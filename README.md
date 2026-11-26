@@ -52,7 +52,7 @@ AgentWeather is an AI-powered weather forecasting and air-quality monitoring sys
 
 - [x] Phase 1: Development Environment Setup
 - [x] Phase 1.5: Git & GitHub Repository Setup
-- [ ] Phase 2: Data Collection
+- [ ] Phase 2: Data Collection (pipeline implemented; awaiting local validation)
 - [ ] Phase 3: Data Cleaning & Feature Engineering
 - [ ] Phase 4: Exploratory Data Analysis
 - [ ] Phase 5: Model Training & Evaluation
